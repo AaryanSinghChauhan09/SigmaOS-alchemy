@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-alchemy: alchemy component model.
 //!
 //! Real implementation: alchemy_items, events, validation, deterministic storage.
