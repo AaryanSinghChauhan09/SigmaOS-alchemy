@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-alchemy
 - **Description:** Alchemy component for SigmaOS
-- **Implementation:** Rust crate — 2 source file(s), ~212 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~206 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** chore: forbid unsafe_code at crate roots (47 minutes ago)
-- **Working tree:** 4 uncommitted change(s)
+- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (26 minutes ago)
+- **Working tree:** clean
 
 ## Connection status
 
