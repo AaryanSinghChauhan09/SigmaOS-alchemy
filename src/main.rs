@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-alchemy — CLI over the persistent alchemy-item store.
 //!
 //! Commands:
