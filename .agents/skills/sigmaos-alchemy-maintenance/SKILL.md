@@ -1,6 +1,6 @@
 ---
 name: sigmaos-alchemy-maintenance
-description: Maintain SigmaOS-alchemy (system): Alchemy component for SigmaOS
+description: "Maintain SigmaOS-alchemy (system): Alchemy component for SigmaOS"
 ---
 
 # SigmaOS-alchemy Maintenance & Parity Skill
