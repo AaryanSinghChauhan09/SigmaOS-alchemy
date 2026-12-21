@@ -1,6 +1,6 @@
 # SigmaOS-alchemy Component Wiki
 
-Alchemy component for SigmaOS
+unit conversion engine
 
 ## Overview
 
