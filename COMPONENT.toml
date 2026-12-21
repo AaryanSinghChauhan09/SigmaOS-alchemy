@@ -3,7 +3,7 @@ name = "SigmaOS-alchemy"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Alchemy component for SigmaOS"
+description = "unit conversion engine"
 upstream = []
 
 [contract]
