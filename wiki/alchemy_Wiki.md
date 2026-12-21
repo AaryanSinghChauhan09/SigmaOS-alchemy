@@ -6,7 +6,7 @@ unit conversion engine
 
 SigmaOS-alchemy is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `SigmaOS-alchemy`, `sigmaos-alchemy`
 
 **Depends on:** `SigmaOS-system`
 
