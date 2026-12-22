@@ -3,7 +3,7 @@ name = "SigmaOS-alchemy"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS alchemy component"
+description = "unit conversion engine"
 
 [lib]
 name = "alchemy"
