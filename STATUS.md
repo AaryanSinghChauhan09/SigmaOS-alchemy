@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Alchemy component for SigmaOS
+- **Description:** unit conversion engine
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-alchemy` · Version `0.1.0` · Kind `common_lib` · Category `Developer Tools`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

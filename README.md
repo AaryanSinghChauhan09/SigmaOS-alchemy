@@ -1,6 +1,6 @@
 # SigmaOS-alchemy
 
-- **Description:** Alchemy component for SigmaOS
+- **Description:** unit conversion engine
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~206 non-empty LOC
 - **Tests:** `tests/` present
