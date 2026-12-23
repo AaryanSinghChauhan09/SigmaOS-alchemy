@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-alchemy` code, tests, manifests, or d
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "SigmaOS-alchemy", "sigmaos-alchemy" |
 | **Depends on** | "SigmaOS-system" |
 
 ## 2. Current Status
